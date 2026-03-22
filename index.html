@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gesmedi Soluciones Médicas – Centro médico privado en Madrid con más de 20 años de experiencia. 29 especialidades médicas, análisis clínicos, ecografías 4D, ginecología y más. Gran Vía, Madrid." />
+  <meta name="keywords" content="médico Madrid, clínica Madrid, Gesmedi, análisis clínicos, ginecología Madrid, especialidades médicas, Gran Vía médico" />
+  <meta property="og:title" content="Gesmedi Soluciones Médicas – Madrid" />
+  <meta property="og:description" content="Centro médico privado en Madrid con 29 especialidades, más de 40 profesionales y tecnología de vanguardia." />
+  <meta property="og:type" content="website" />
+  <title>Gesmedi Soluciones Médicas | Centro Médico en Madrid</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo">
+          <div class="nav-logo-icon">
+            <!-- Medical cross SVG -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19 8h-3V5a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v3H5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h3v3a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-3h3a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1zm-1 6h-3a1 1 0 0 0-1 1v3h-4v-3a1 1 0 0 0-1-1H6v-4h3a1 1 0 0 0 1-1V6h4v3a1 1 0 0 0 1 1h3v4z"/>
+            </svg>
+          </div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Gesmedi</span>
+            <span class="nav-logo-sub">Soluciones Médicas</span>
+          </div>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav-links">
+          <li><a href="#sobre">Nosotros</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#ventajas">Por Qué Gesmedi</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="tel:+34911138775" class="nav-cta">📞 911 138 775</a></li>
+        </ul>
+
+        <!-- Burger button (mobile only) -->
+        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div id="nav-overlay" aria-hidden="true"></div>
+
+  <!-- Mobile nav panel -->
+  <div id="nav-panel" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <ul class="mobile-links">
+      <li><a href="#sobre" class="nav-link-mobile">Nosotros</a></li>
+      <li><a href="#especialidades" class="nav-link-mobile">Especialidades</a></li>
+      <li><a href="#equipo" class="nav-link-mobile">Equipo Médico</a></li>
+      <li><a href="#ventajas" class="nav-link-mobile">Por Qué Gesmedi</a></li>
+      <li><a href="#contacto" class="nav-link-mobile">Horario y Contacto</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="tel:+34911138775" class="btn btn-secondary" style="border-color:rgba(255,255,255,0.5);width:100%;justify-content:center;font-size:1.05rem;">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        911 138 775
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Left: Content -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Centro Médico Privado · Madrid
+          </div>
+
+          <h1 class="hero-title">
+            Soluciones Médicas<br>
+            <span>Integrales</span><br>
+            en Madrid
+          </h1>
+
+          <p class="hero-subtitle">
+            Más de 20 años cuidando la salud de nuestros pacientes. 29 especialidades médicas, tecnología de vanguardia y más de 40 profesionales comprometidos con tu bienestar en el corazón de Madrid.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+              Solicitar Cita
+            </a>
+            <a href="tel:+34911138775" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              Llamar Ahora
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">20+</span>
+              <span class="hero-stat-label">Años de experiencia</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">29</span>
+              <span class="hero-stat-label">Especialidades médicas</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">40+</span>
+              <span class="hero-stat-label">Profesionales</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">10K+</span>
+              <span class="hero-stat-label">Pacientes al mes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Visual card -->
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img
+              src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80"
+              alt="Recepción clínica médica moderna Gesmedi Madrid"
+              class="hero-card-img"
+              loading="eager"
+              onerror="this.src='https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80'"
+            />
+            <div class="hero-card-info">
+              <div class="hero-card-text">
+                <span class="hero-card-title">Centro Médico Madrid</span>
+                <span class="hero-card-sub">Calle de Hortaleza, 65 · Madrid</span>
+              </div>
+              <span class="hero-card-badge">Abierto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SOBRE NOSOTROS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <!-- Image -->
+        <div class="sobre-img-wrap fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=800&q=80"
+            alt="Médicos profesionales Gesmedi Madrid"
+            class="sobre-img"
+            loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=800&q=80'"
+          />
+          <div class="sobre-badge">
+            <span class="sobre-badge-num">20+</span>
+            <span class="sobre-badge-text">Años de Confianza</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="sobre-content fade-up">
+          <span class="section-label">Sobre Nosotros</span>
+          <h2 class="section-title">Tu salud, nuestra misión desde hace más de dos décadas</h2>
+          <p class="section-subtitle">
+            Gesmedi Soluciones Médicas es una empresa formada por profesionales del ámbito de la salud con más de 20 años de experiencia en el mundo sanitario. Nacimos con el objetivo de ofrecer soluciones integrales a las necesidades médicas de nuestros pacientes, haciendo que la medicina privada de alto nivel esté al alcance de todos a precios muy competitivos.
+          </p>
+          <p style="margin-top:16px;font-size:0.9rem;color:#5a6a7a;line-height:1.8;">
+            Aportamos valor a los centros médicos de mayor prestigio, facilitando la consulta y el diagnóstico, e incorporamos las últimas tecnologías en pruebas de imagen, análisis clínico y anatomía patológica. Con más de 80 centros en toda España y presencia en Madrid, Barcelona, Burgos, Málaga y Toledo.
+          </p>
+
+          <div class="sobre-features">
+            <div class="sobre-feature">
+              <div class="sobre-feature-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="sobre-feature-body">
+                <h4>Tecnología de Vanguardia</h4>
+                <p>Equipamiento de última generación para diagnóstico por imagen, incluyendo ecografías 4D, análisis clínicos avanzados y genética molecular.</p>
+              </div>
+            </div>
+
+            <div class="sobre-feature">
+              <div class="sobre-feature-icon">
+                <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+              </div>
+              <div class="sobre-feature-body">
+                <h4>Más de 40 Profesionales</h4>
+                <p>Un equipo multidisciplinar de especialistas comprometidos con la excelencia clínica y la atención personalizada a cada paciente.</p>
+              </div>
+            </div>
+
+            <div class="sobre-feature">
+              <div class="sobre-feature-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div class="sobre-feature-body">
+                <h4>Cobertura Nacional</h4>
+                <p>Más de 500 profesionales sanitarios y más de 80 centros médicos a lo largo de toda España para estar siempre cerca de ti.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       ESPECIALIDADES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="especialidades">
+    <div class="container">
+      <div class="esp-header fade-up">
+        <span class="section-label">Nuestros Servicios</span>
+        <h2 class="section-title">29 Especialidades Médicas a tu Alcance</h2>
+        <p class="section-subtitle">
+          Ofrecemos una amplia cartera de servicios médicos con la más alta calidad asistencial y precios accesibles. Desde consultas generales hasta las pruebas diagnósticas más especializadas.
+        </p>
+      </div>
+
+      <div class="esp-grid">
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 8h-3V5a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v3H5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h3v3a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-3h3a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1z"/></svg>
+          </div>
+          <h3>Medicina General</h3>
+          <p>Atención médica integral para adultos. Diagnóstico, seguimiento y tratamiento de enfermedades comunes y crónicas.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M9.5 11c1.93 0 3.5-1.57 3.5-3.5S11.43 4 9.5 4 6 5.57 6 7.5 7.57 11 9.5 11zm0-5C10.33 6 11 6.67 11 7.5S10.33 9 9.5 9 8 8.33 8 7.5 8.67 6 9.5 6zM14.5 11c.16 0 .3-.02.46-.04C14.96 10.22 15 9.36 15 8.5c0-.85-.06-1.67-.27-2.44.09-.02.18-.06.27-.06C16.43 6 17.5 7.07 17.5 8.5S16.43 11 14.5 11zM4 20v-1c0-2.14 3.36-3.88 7.5-4C12.21 15 12.91 15 13.5 15c1.03 0 2 .1 2.89.27C16.91 14.49 17.44 14 18 14c.55 0 1.05.2 1.42.53C20.36 15.52 21 16.74 21 18v1h2v1H1v-1h3z"/></svg>
+          </div>
+          <h3>Ginecología y Obstetricia</h3>
+          <p>Revisiones ginecológicas completas, seguimiento del embarazo, ecografías obstétricas y planificación familiar.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <h3>Ecografías 4D</h3>
+          <p>Tecnología punta de ecografía 4D para ver al feto con gran nitidez. También ecografías abdominales, tiroideas y musculoesqueléticas.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M7 11H5V9H3v2H1v2h2v2h2v-2h2zm10 0v2h2v-2h2V9h-2V7h-2v2h-2v2h2zm-4-8C9.25 3 6 6.25 6 10.5S9.25 18 13 18s7-3.25 7-7.5S16.75 3 13 3zm0 13c-3.03 0-5.5-2.46-5.5-5.5S9.97 5 13 5s5.5 2.46 5.5 5.5S16.03 16 13 16z"/></svg>
+          </div>
+          <h3>Análisis Clínicos</h3>
+          <p>Análisis de sangre y orina completos, desde básicos hasta genética molecular y estudios anatomopatológicos avanzados.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <h3>Seguros Médicos</h3>
+          <p>Trabajamos con las principales aseguradoras médicas. Consulta si tu seguro tiene cobertura en nuestros centros.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          </div>
+          <h3>Certificados Médicos</h3>
+          <p>Emisión de certificados médicos oficiales para conducir, deporte, trabajo, adopciones y cualquier trámite legal.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2.05v2.02c3.95.49 7 3.85 7 7.93 0 3.21-1.81 6-4.72 7.72L13 18v4c5-1 9-5.54 9-10 0-5.18-3.95-9.45-9-9.95zM11 2.05C5.95 2.55 2 6.82 2 12c0 4.46 4 8.99 9 10v-4l-2.28 1.72C5.81 18 4 15.21 4 12c0-4.08 3.05-7.44 7-7.93V2.05z"/></svg>
+          </div>
+          <h3>Cardiología</h3>
+          <p>Electrocardiogramas, holter cardíaco, ecocardiografía y consulta especializada en enfermedades cardiovasculares.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg>
+          </div>
+          <h3>Nutrición y Dietética</h3>
+          <p>Planes de alimentación personalizados, control del peso, tratamiento de trastornos alimenticios y asesoramiento nutricional.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z"/></svg>
+          </div>
+          <h3>Traumatología y Cirugía</h3>
+          <p>Atención de lesiones musculoesqueléticas, fracturas, infiltraciones articulares y cirugía ortopédica programada.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.62 5.31 4.12 6.84L5 21l4.23-2.12C10.13 19.27 11.04 19.4 12 19.4c5.52 0 10-3.58 10-8s-4.48-8-10-8zm1 11h-2V9h2v5zm0-7h-2V5h2v2z"/></svg>
+          </div>
+          <h3>Psicología Clínica</h3>
+          <p>Terapia individual y de pareja, tratamiento de ansiedad, depresión, estrés y otras patologías de salud mental.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          </div>
+          <h3>Urgencias y Consultas Rápidas</h3>
+          <p>Atención rápida para procesos agudos y urgencias no vitales. Sin largas esperas, con cita previa disponible el mismo día.</p>
+        </div>
+
+        <div class="esp-card fade-up">
+          <div class="esp-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+          </div>
+          <h3>Dermatología</h3>
+          <p>Diagnóstico y tratamiento de enfermedades de la piel, pelo y uñas. Dermatoscopia digital y tratamientos estéticos dermatológicos.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       EQUIPO MÉDICO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="equipo">
+    <div class="equipo-bg"></div>
+    <div class="container equipo-inner">
+      <div class="equipo-header fade-up">
+        <span class="section-label">Nuestro Equipo</span>
+        <h2 class="section-title">Profesionales con Vocación y Experiencia</h2>
+        <p class="section-subtitle">
+          Contamos con más de 40 especialistas seleccionados por su excelencia clínica, trayectoria profesional y compromiso con la atención al paciente. Un equipo multidisciplinar que trabaja de forma coordinada para ofrecerte la mejor atención.
+        </p>
+      </div>
+
+      <div class="equipo-grid fade-up">
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 8h-3V5a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v3H5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h3v3a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-3h3a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1z"/></svg>
+          </div>
+          <h3>Médicos Generales</h3>
+          <p>Atención primaria integral y coordinación de especialidades</p>
+        </div>
+
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M9.5 11c1.93 0 3.5-1.57 3.5-3.5S11.43 4 9.5 4 6 5.57 6 7.5 7.57 11 9.5 11zm0-5C10.33 6 11 6.67 11 7.5S10.33 9 9.5 9 8 8.33 8 7.5 8.67 6 9.5 6zM14.5 11c.16 0 .3-.02.46-.04C14.96 10.22 15 9.36 15 8.5c0-.85-.06-1.67-.27-2.44.09-.02.18-.06.27-.06C16.43 6 17.5 7.07 17.5 8.5S16.43 11 14.5 11zM4 20v-1c0-2.14 3.36-3.88 7.5-4C12.21 15 12.91 15 13.5 15c1.03 0 2 .1 2.89.27C16.91 14.49 17.44 14 18 14c.55 0 1.05.2 1.42.53C20.36 15.52 21 16.74 21 18v1h2v1H1v-1h3z"/></svg>
+          </div>
+          <h3>Ginecólogos y Obstetras</h3>
+          <p>Especialistas en salud de la mujer y seguimiento del embarazo</p>
+        </div>
+
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M7 11H5V9H3v2H1v2h2v2h2v-2h2zm10 0v2h2v-2h2V9h-2V7h-2v2h-2v2h2zm-4-8C9.25 3 6 6.25 6 10.5S9.25 18 13 18s7-3.25 7-7.5S16.75 3 13 3zm0 13c-3.03 0-5.5-2.46-5.5-5.5S9.97 5 13 5s5.5 2.46 5.5 5.5S16.03 16 13 16z"/></svg>
+          </div>
+          <h3>Analistas Clínicos</h3>
+          <p>Expertos en diagnóstico de laboratorio y genética molecular</p>
+        </div>
+
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2.05v2.02c3.95.49 7 3.85 7 7.93 0 3.21-1.81 6-4.72 7.72L13 18v4c5-1 9-5.54 9-10 0-5.18-3.95-9.45-9-9.95zM11 2.05C5.95 2.55 2 6.82 2 12c0 4.46 4 8.99 9 10v-4l-2.28 1.72C5.81 18 4 15.21 4 12c0-4.08 3.05-7.44 7-7.93V2.05z"/></svg>
+          </div>
+          <h3>Cardiólogos</h3>
+          <p>Diagnóstico y tratamiento de enfermedades del corazón</p>
+        </div>
+
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z"/></svg>
+          </div>
+          <h3>Traumatólogos</h3>
+          <p>Cirugía ortopédica y tratamiento de lesiones del aparato locomotor</p>
+        </div>
+
+        <div class="equipo-card">
+          <div class="equipo-icon">
+            <svg viewBox="0 0 24 24"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg>
+          </div>
+          <h3>Nutricionistas</h3>
+          <p>Planes personalizados y asesoramiento en dietética y nutrición</p>
+        </div>
+      </div>
+
+      <div class="equipo-cta-box fade-up">
+        <h3>¿Quieres conocer a nuestro equipo?</h3>
+        <p>Todos nuestros profesionales están colegiados y con amplia experiencia en sus respectivas especialidades. Solicita información sobre el especialista que necesitas.</p>
+        <a href="tel:+34911138775" class="btn btn-secondary">Contactar con el Centro</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       POR QUÉ GESMEDI
+  ═══════════════════════════════════════════════════════ -->
+  <section id="ventajas">
+    <div class="container">
+      <div class="ventajas-header fade-up">
+        <span class="section-label">Por Qué Elegirnos</span>
+        <h2 class="section-title">Por Qué Gesmedi es tu Mejor Elección</h2>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Cada aspecto de nuestro servicio está diseñado para ofrecerte la mejor experiencia médica, combinando excelencia clínica con accesibilidad y calidez humana.
+        </p>
+      </div>
+
+      <div class="ventajas-grid">
+        <div class="ventaja-card fade-up">
+          <div class="ventaja-num">01</div>
+          <div class="ventaja-body">
+            <h3>Medicina Privada al Alcance de Todos</h3>
+            <p>Creemos que la medicina privada de alto nivel debe ser accesible. Nuestros precios son muy competitivos sin sacrificar ni un ápice de calidad asistencial. Tarifas claras y sin sorpresas.</p>
+          </div>
+        </div>
+
+        <div class="ventaja-card fade-up">
+          <div class="ventaja-num">02</div>
+          <div class="ventaja-body">
+            <h3>Tecnología Diagnóstica de Última Generación</h3>
+            <p>Invertimos continuamente en equipamiento médico de vanguardia: ecografía 4D, análisis de genética molecular, anatomía patológica avanzada y más, para ofrecerte el diagnóstico más preciso.</p>
+          </div>
+        </div>
+
+        <div class="ventaja-card fade-up">
+          <div class="ventaja-num">03</div>
+          <div class="ventaja-body">
+            <h3>Atención Personalizada y Sin Esperas</h3>
+            <p>Valoramos tu tiempo. Con cita previa rápida y gestión eficiente de consultas, minimizamos los tiempos de espera para que recibas atención ágil y personalizada en cada visita.</p>
+          </div>
+        </div>
+
+        <div class="ventaja-card fade-up">
+          <div class="ventaja-num">04</div>
+          <div class="ventaja-body">
+            <h3>Equipo Multidisciplinar Coordinado</h3>
+            <p>Nuestros especialistas trabajan de forma coordinada, compartiendo información clínica y colaborando en casos complejos para garantizarte una atención integral, coherente y de la máxima calidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HORARIO Y CONTACTO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="contacto">
+    <div class="container">
+      <div class="esp-header fade-up" style="text-align:left;margin-bottom:48px;">
+        <span class="section-label">Contacto y Horario</span>
+        <h2 class="section-title">Visítanos o Llámanos</h2>
+      </div>
+
+      <div class="contacto-grid">
+        <!-- Hours + contact info -->
+        <div class="contacto-left">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:20px;color:#0D6E6E;">Horario de Atención</h3>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Día</th>
+                <th>Horario</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lunes</td>
+                <td>10:00 – 20:00</td>
+                <td class="open">Abierto</td>
+              </tr>
+              <tr>
+                <td>Martes</td>
+                <td>10:00 – 20:00</td>
+                <td class="open">Abierto</td>
+              </tr>
+              <tr>
+                <td>Miércoles</td>
+                <td>10:00 – 20:00</td>
+                <td class="open">Abierto</td>
+              </tr>
+              <tr>
+                <td>Jueves</td>
+                <td>10:00 – 20:00</td>
+                <td class="open">Abierto</td>
+              </tr>
+              <tr>
+                <td>Viernes</td>
+                <td>10:00 – 20:00</td>
+                <td class="open">Abierto</td>
+              </tr>
+              <tr>
+                <td>Sábado</td>
+                <td>—</td>
+                <td class="closed">Cerrado</td>
+              </tr>
+              <tr>
+                <td>Domingo</td>
+                <td>—</td>
+                <td class="closed">Cerrado</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <h4>Teléfono Principal</h4>
+                <a href="tel:+34911138775">911 138 775</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/34660425914" target="_blank" rel="noopener">660 425 914</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <h4>Email</h4>
+                <a href="mailto:ana.delhoyo@gesmedi.com">ana.delhoyo@gesmedi.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <h4>Dirección</h4>
+                <p>Calle de Hortaleza, 65<br>28004 Madrid, España</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <h4>Horario</h4>
+                <p>Lunes a Viernes: 10:00 – 20:00 h</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: quick action -->
+        <div class="contacto-right">
+          <div style="background:#fff;border-radius:20px;padding:36px;border:1px solid #e8f0f0;margin-bottom:32px;">
+            <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:8px;color:#2D3748;">¿Necesitas una cita?</h3>
+            <p style="font-size:0.9rem;color:#6b7a8d;margin-bottom:24px;line-height:1.6;">Contacta con nosotros por teléfono o WhatsApp y te atenderemos de inmediato. También puedes enviarnos un email.</p>
+
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <a href="tel:+34911138775" class="btn btn-primary" style="justify-content:center;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+                Llamar: 911 138 775
+              </a>
+              <a href="https://wa.me/34660425914" target="_blank" rel="noopener" class="btn btn-outline" style="justify-content:center;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="#0D6E6E"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp: 660 425 914
+              </a>
+              <a href="mailto:ana.delhoyo@gesmedi.com" class="btn" style="justify-content:center;background:#F9FAFB;color:#2D3748;border:1px solid #e8f0f0;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="#0D6E6E"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                Enviar Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-wrap fade-up">
+        <iframe
+          src="https://maps.google.com/maps?q=40.4246815,-3.6981838&z=16&output=embed"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Gesmedi Soluciones Médicas Madrid">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand col -->
+        <div>
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 8h-3V5a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v3H5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h3v3a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-3h3a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1z"/></svg>
+            </div>
+            <span class="footer-logo-name">Gesmedi Soluciones Médicas</span>
+          </div>
+          <p style="font-size:0.87rem;line-height:1.8;max-width:280px;">
+            Centro médico privado en Madrid con más de 20 años de experiencia. 29 especialidades, tecnología de vanguardia y un equipo de más de 40 profesionales a tu servicio.
+          </p>
+          <p style="margin-top:16px;font-size:0.82rem;color:rgba(255,255,255,0.4);">
+            NIF: B87190625 · Gesmedi Global Solutions S.L.
+          </p>
+        </div>
+
+        <!-- Servicios -->
+        <div class="footer-col">
+          <h4>Especialidades</h4>
+          <ul>
+            <li><a href="#especialidades">Medicina General</a></li>
+            <li><a href="#especialidades">Ginecología</a></li>
+            <li><a href="#especialidades">Ecografías 4D</a></li>
+            <li><a href="#especialidades">Análisis Clínicos</a></li>
+            <li><a href="#especialidades">Cardiología</a></li>
+            <li><a href="#especialidades">Traumatología</a></li>
+            <li><a href="#especialidades">Psicología</a></li>
+          </ul>
+        </div>
+
+        <!-- Información -->
+        <div class="footer-col">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#sobre">Sobre Nosotros</a></li>
+            <li><a href="#equipo">Equipo Médico</a></li>
+            <li><a href="#ventajas">Por Qué Gesmedi</a></li>
+            <li><a href="#contacto">Horario y Contacto</a></li>
+            <li><a href="https://gesmedi.com" target="_blank" rel="noopener">Web Oficial</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              <a href="tel:+34911138775" style="color:rgba(255,255,255,0.72);">911 138 775</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+              <a href="https://wa.me/34660425914" style="color:rgba(255,255,255,0.72);">660 425 914</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>ana.delhoyo@gesmedi.com</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>C/ de Hortaleza, 65<br>28004 Madrid</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gesmedi Global Solutions S.L. Todos los derechos reservados.</p>
+        <p>
+          <a href="https://gesmedi.com" target="_blank" rel="noopener">www.gesmedi.com</a>
+          &nbsp;·&nbsp;
+          <a href="mailto:formacion@gesmedi.com">formacion@gesmedi.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
